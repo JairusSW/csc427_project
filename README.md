@@ -1,12 +1,14 @@
 I'm gonna be honest, I used codex to build out most of this. My brain is deep fried. HOWEVER, I've been going through the entire codebase and cross-referencing with docs, asking chatgpt about things, and tweaking things myself. I feel like I now have a fairly decent/good grasp of blade and php now, though i'm far from fluent.
 
-to run:
+To run locally, install and start Docker Desktop, then run:
 
 ```sh
 docker compose up -d --build
 ```
 
-Open <http://localhost:8088>
+Open <http://localhost:8088>. The first startup builds the app and initializes the database, so it may take a few minutes.
+
+To stop the app, run `docker compose down`. Your database data is kept for the next time you start it.
 
 # Attribution
 
