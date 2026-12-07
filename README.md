@@ -46,3 +46,5 @@ I used Artisan to do the initial scaffold. I then used Codex to implement the pa
 Beyond that, it was really a bunch of me asking codex what things meant, how to do things (my intellisense still is not working right so i can't see methods and stuff, so i asked it what methods to use and also checked docs too splitscreen). Essentially, I had ai make the frontend. I implemented the a good chunk of the backend and asked it a lot of questions whenever i was stuck or confused.
 
 > please set up multiple controllers so it follows solid
+
+codex like hid my .env file so i reverted it's change
